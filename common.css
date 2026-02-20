@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color:azure;
+    color: black;
+    
+}
+header{
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: gray;
+    z-index: 1000;    
+  
+}
+header h1{
+    text-align: center;
+}
+header nav {
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    text-decoration: none;
+}
+nav a:hover{
+    background-color: green;
+    color: black;
+}
+main{
+    margin-top: 20px;
+}
+main h2{
+    text-align: center;
+    color: blue;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+/* main form{
+    border: 2px solid black;
+} */
+main form button{
+    text-align: center;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin: 5px 10px;
+}
+main form button:hover{
+    background-color: black;
+    color: white;
+}
+footer{
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: gray;
+    z-index: 1000;    
+  
+}
+details{
+  margin-bottom: 2px;
+  border-radius: 5px;
+  padding: 10px;
+  
+}
+details:hover{
+  background-color: greenyellow;
+
+}
+.registerform h1{
+    text-align: center;
+}
+.registerform{
+    background-color: antiquewhite;
+    color: dodgerblue;;
+    padding-left: 25%;
+    padding-right: 25%;
+}
+fieldset{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+fieldset .gender{
+    display: flex;
+    gap: 5px;
+}
+.registerbtn{
+    display: flex;
+    margin: 5px 10px;
+    justify-content: space-between;
+}
+

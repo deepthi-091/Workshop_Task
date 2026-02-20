@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <link rel="stylesheet" href="common.css">
+</head>
+<body>
+    <section class="registerform">
+        <h1>Workshop Registration Form</h1>
+        <form action="response.html" target="_blank">
+            <fieldset>
+                <legend>Personal details</legend>
+                <label for="name">Full Name:</label>
+                <input type="text" name="name" id="name" placeholder="enter your name">
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="enter you email"> 
+                <label for="phonenum">Phone Number:</label>
+                <input type="tel" name="phonenum" id="phonenum" placeholder="enter ypu 10-digit mobile number">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" name="dob" id="dob">
+                <section class="special">
+                    
+                    <label for="gender">Select your gender:</label>
+                    <input type="radio" name="gender" id="gender" value="male">
+                    <label for="gender">Male</label>
+                    <input type="radio" name="gender" id="gender" value="female">
+                    <label for="gender">Female</label>
+                    <input type="radio" name="gender" id="gender" value="others">
+                    <label for="gender">others</label>
+                </section>
+            </fieldset>
+            <fieldset>
+                <legend>Professional Details</legend>
+                <label for="eduacation">Eduaction Qualification</label>
+                <input type="text" name="eduacation" id="eduacation" placeholder="enter your degree">
+                <label for="collegename">College/Comapny name</label>
+                <input type="text" name="collegename" id="collegename" placeholder="Enter your collegename">
+                <label for="yearsofexperience">Experience:</label>
+                <input type="text" list="yearsofexperience">
+                <datalist id="yearsofexperience">
+                    <option value="0">0</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                </datalist>
+            </fieldset>
+            <fieldset>
+                <legend>Workshop Preference</legend>
+                <label for="batch">Select your Prefered Batch:</label>
+                <section class="special">
+                    
+                    <input type="radio" name="batch" id="batch" value="Morning">
+                    <label for="batch">Morning</label>
+                    <input type="radio" name="batch" id="batch" value="Evening">
+                    <label for="mode">Evening</label>
+                </section>
+                <label for="mode">Select your Prefered Batch:</label>
+                <section class="special">
+                    <input type="radio" name="mode" id="mode" value="online">
+                    <label for="mode">Online</label>
+                    <input type="radio" name="mode" id="mode" value="offline">
+                    <label for="mode">Offline</label>
+                </section>
+                <label for="Topics">Topics Intersterd:</label>
+                <section class="special">
+                    <input type="checkbox" name="Topics" id="Topics" value="html">
+                    <label for="Topics">Html</label>
+                    <input type="checkbox" name="Topics" id="Topics" value="html">
+                    <label for="Topics">js</label>
+                    <input type="checkbox" name="Topics" id="Topics" value="html">
+                    <label for="Topics">css</label>
+                </section>
+                <label for="msg">Write about ypurself</label>
+                <textarea name="msg" id="msg" rows="3"></textarea>
+                <label for="resume">Uplaod your resume:</label>
+                <input type="file" name="resume" id="resume" accept=".pdf">
+                <section class="special">
+                    <input type="checkbox" name="ac" id="sc" value="true">
+                <label for="sc">I agree all <small>Terms and condition</small></label>
+                </section>
+            </fieldset>
+            <section class="registerbtn">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+                <button type="button"><a href="home.html">Back to home page</a></button>
+            </section>
+        </form>
+    </section>
+</body>
+</html>
